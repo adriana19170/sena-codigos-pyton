@@ -1,0 +1,5 @@
+tiempo= input("inserte numero de horas trabajadas: ")
+pago= input ("inserte paga por hora: ")
+paga= int(tiempo)*int(pago)
+print(f"su paga es: {paga}")
+input()

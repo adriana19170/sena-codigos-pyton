@@ -1,0 +1,6 @@
+alto= input ("ingrese su altura (m): ")
+peso= input ("ingrese su peso (kg): ")
+imc1= float(alto)**2*float(peso)
+imc= round(imc1,2)
+print(f"tu indice de masa corporal es {imc}")
+input ()
